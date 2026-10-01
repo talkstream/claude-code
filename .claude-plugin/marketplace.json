@@ -81,6 +81,16 @@
       "category": "development"
     },
     {
+      "name": "fseventsd-health",
+      "description": "SessionStart hook for macOS that warns when the system fseventsd daemon has grown far beyond its launchd memory budget, and prints the no-reboot fix",
+      "version": "1.0.0",
+      "author": {
+        "name": "talkstream"
+      },
+      "source": "./plugins/fseventsd-health",
+      "category": "productivity"
+    },
+    {
       "name": "hookify",
       "description": "Easily create custom hooks to prevent unwanted behaviors by analyzing conversation patterns or from explicit instructions. Define rules via simple markdown files.",
       "version": "0.1.0",
